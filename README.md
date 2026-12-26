@@ -1,3 +1,12 @@
-First we implemented  class Athlete Our instance attributes are name,birthdate,sportsname,score, worldrank,countParticipation.
-We implemented getters and setters and athleteScoreRecordLimit method  which when we call it we learn if our athlete can participate in M100 or in TRIPLOUN
+# Athlete Management System
+
+A simple Python class that represents an athlete and provides basic functionality for managing athlete data and checking participation eligibility in sports events.
+
+## Features
+
+- Store athlete information: name, birthdate, sport name, score, world rank, and participation count
+- Getter and setter methods for all attributes
+- Increase participation count
+- Check if an athlete can participate in a sport event based on a score record limit
+- Supported sports: `M100` and `TRIPLOUN`
 
